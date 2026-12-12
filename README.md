@@ -27,8 +27,9 @@ python  c++  bash  kali  nmap  wireshark  cisco-ios  suricata  cowrie
 root@felixforsman:~# ls ~/projects
 honeynet-threat-hunting    month-long public honeynet, 7 IoCs, a Suricata rule for each
 security-labs              write-ups, home lab builds, cheat sheets
+linux-hardening-audit      read-only bash audit: ssh, firewall, updates, sysctl
 ```
 
-**Featured:** [honeynet-threat-hunting](https://github.com/felixforsman/honeynet-threat-hunting) · **Labs and write-ups:** [security-labs](https://github.com/felixforsman/security-labs)
+**Featured:** [honeynet-threat-hunting](https://github.com/felixforsman/honeynet-threat-hunting) · **Tool:** [linux-hardening-audit](https://github.com/felixforsman/linux-hardening-audit) · **Labs and write-ups:** [security-labs](https://github.com/felixforsman/security-labs)
 
 <sub>All testing is done in my own lab or on legal training platforms.</sub>
