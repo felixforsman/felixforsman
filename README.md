@@ -17,8 +17,8 @@ root@felixforsman:~# cat focus.txt
 [+] blue side too         honeypots, Suricata rules, threat hunting
 
 root@felixforsman:~# cat roadmap.txt
-[    done     ] TryHackMe: Pre Security, Security 101
-[    next     ] TryHackMe: Jr Penetration Tester
+[    done     ] TryHackMe: Pre Security
+[    next     ] TryHackMe: Jr Penetration Tester, Security 101
 [    todo     ] PT1  ->  Security+  ->  HTB CPTS  ->  OSCP
 
 root@felixforsman:~# ls ~/tools
