@@ -19,7 +19,7 @@ root@felixforsman:~# cat focus.txt
 root@felixforsman:~# cat roadmap.txt
 [    done     ] TryHackMe: Pre Security, Security 101
 [    next     ] TryHackMe: Jr Penetration Tester
-[    todo     ] eJPT  ->  Security+  ->  HTB CPTS  ->  OSCP
+[    todo     ] PT1  ->  Security+  ->  HTB CPTS  ->  OSCP
 
 root@felixforsman:~# ls ~/tools
 python  c++  bash  kali  nmap  wireshark  cisco-ios  suricata  cowrie
