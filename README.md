@@ -44,4 +44,3 @@ esp32-transport-display    group project: live departures on ESP32-S3 (C++, LVGL
 Looking for a **summer 2027 internship in IT security** (pentest, SOC or network security). Reach me on [LinkedIn](https://www.linkedin.com/in/felix-forsman).
 
 <sub>All testing is done in my own lab or on legal training platforms.</sub>
-```
